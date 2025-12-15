@@ -1,0 +1,422 @@
+[
+  {
+    "msdyn_indworkerid": "WorkerId_0001_demo",
+    "msdyn_indname": "Adrian King",
+    "msdyn_indtitle": "Store Manager",
+    "msdyn_indemail": "adrian.king@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0002_demo",
+    "msdyn_indname": "Morgan Ellis",
+    "msdyn_indtitle": "Store Manager",
+    "msdyn_indemail": "morgan.ellis@fourthcoffeestyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0003_demo",
+    "msdyn_indname": "Aaliyah Brooks",
+    "msdyn_indtitle": "Store Manager",
+    "msdyn_indemail": "aaliyah.brooks@lakeshoreretailcitystyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0004_demo",
+    "msdyn_indname": "Amara White",
+    "msdyn_indtitle": "Store Manager",
+    "msdyn_indemail": "amara.white@contosostylehub.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0005_demo",
+    "msdyn_indname": "Violet Martinez",
+    "msdyn_indtitle": "Store Manager",
+    "msdyn_indemail": "violet.martinez@fabrikamtrends.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0006_demo",
+    "msdyn_indname": "Jayden Phillips",
+    "msdyn_indtitle": "Assistant Manager",
+    "msdyn_indemail": "jayden.phillips@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0007_demo",
+    "msdyn_indname": "Marcus Patel",
+    "msdyn_indtitle": "Assistant Manager",
+    "msdyn_indemail": "marcus.patel@fourthcoffeestyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0008_demo",
+    "msdyn_indname": "Kai Carter",
+    "msdyn_indtitle": "Assistant Manager",
+    "msdyn_indemail": "kai.carter@lakeshoreretailcitystyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0009_demo",
+    "msdyn_indname": "Henry Ross",
+    "msdyn_indtitle": "Assistant Manager",
+    "msdyn_indemail": "henry.ross@contosostylehub.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0010_demo",
+    "msdyn_indname": "Kiana Anderson",
+    "msdyn_indtitle": "Assistant Manager",
+    "msdyn_indemail": "kiana.anderson@fabrikamtrends.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0011_demo",
+    "msdyn_indname": "Renata Hall",
+    "msdyn_indtitle": "Cashier",
+    "msdyn_indemail": "renata.hall@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0012_demo",
+    "msdyn_indname": "Hannah Jarvis",
+    "msdyn_indtitle": "Cashier",
+    "msdyn_indemail": "hannah.jarvis@fourthcoffeestyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0013_demo",
+    "msdyn_indname": "Serena Davis",
+    "msdyn_indtitle": "Cashier",
+    "msdyn_indemail": "serena.davis@lakeshoreretailcitystyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0014_demo",
+    "msdyn_indname": "Benjamin Stuart",
+    "msdyn_indtitle": "Cashier",
+    "msdyn_indemail": "benjamin.stuart@contosostylehub.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0015_demo",
+    "msdyn_indname": "Juan Morgan",
+    "msdyn_indtitle": "Cashier",
+    "msdyn_indemail": "juan.morgan@fabrikamtrends.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0016_demo",
+    "msdyn_indname": "Mateo Gomez",
+    "msdyn_indtitle": "Cashier",
+    "msdyn_indemail": "mateo.gomez@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0017_demo",
+    "msdyn_indname": "Casey Jensen",
+    "msdyn_indtitle": "Cashier",
+    "msdyn_indemail": "casey.jensen@fourthcoffeestyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0018_demo",
+    "msdyn_indname": "Gabriel Diaz",
+    "msdyn_indtitle": "Cashier",
+    "msdyn_indemail": "gabriel.diaz@lakeshoreretailcitystyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0019_demo",
+    "msdyn_indname": "Michael Peltier",
+    "msdyn_indtitle": "Cashier",
+    "msdyn_indemail": "michael.peltier@contosostylehub.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0020_demo",
+    "msdyn_indname": "Elijah Thompson",
+    "msdyn_indtitle": "Cashier",
+    "msdyn_indemail": "elijah.thompson@fabrikamtrends.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0021_demo",
+    "msdyn_indname": "Vance DeLeon",
+    "msdyn_indtitle": "Customer Service Rep",
+    "msdyn_indemail": "vance.deleon@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0022_demo",
+    "msdyn_indname": "Oscar Ward",
+    "msdyn_indtitle": "Customer Service Rep",
+    "msdyn_indemail": "oscar.ward@fourthcoffeestyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0023_demo",
+    "msdyn_indname": "Miguel Reyes",
+    "msdyn_indtitle": "Customer Service Rep",
+    "msdyn_indemail": "miguel.reyes@lakeshoreretailcitystyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0024_demo",
+    "msdyn_indname": "Avery Washington",
+    "msdyn_indtitle": "Customer Service Rep",
+    "msdyn_indemail": "avery.washington@contosostylehub.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0025_demo",
+    "msdyn_indname": "Aaron Gonzales",
+    "msdyn_indtitle": "Customer Service Rep",
+    "msdyn_indemail": "aaron.gonzales@fabrikamtrends.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0026_demo",
+    "msdyn_indname": "Madison Kim",
+    "msdyn_indtitle": "Customer Service Rep",
+    "msdyn_indemail": "madison.kim@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0027_demo",
+    "msdyn_indname": "Dakota Sanchez",
+    "msdyn_indtitle": "Customer Service Rep",
+    "msdyn_indemail": "dakota.sanchez@fourthcoffeestyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0028_demo",
+    "msdyn_indname": "Ashley Schroeder",
+    "msdyn_indtitle": "Customer Service Rep",
+    "msdyn_indemail": "ashley.schroeder@lakeshoreretailcitystyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0029_demo",
+    "msdyn_indname": "Skylar Bennett",
+    "msdyn_indtitle": "Customer Service Rep",
+    "msdyn_indemail": "skylar.bennett@contosostylehub.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0030_demo",
+    "msdyn_indname": "Wesley Brooks",
+    "msdyn_indtitle": "Customer Service Rep",
+    "msdyn_indemail": "wesley.brooks@fabrikamtrends.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0031_demo",
+    "msdyn_indname": "Fatima Hassan",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "fatima.hassan@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0032_demo",
+    "msdyn_indname": "Joseph Price",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "joseph.price@fourthcoffeestyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0033_demo",
+    "msdyn_indname": "Leila Castillo",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "leila.castillo@lakeshoreretailcitystyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0034_demo",
+    "msdyn_indname": "Terrence Wu",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "terrence.wu@contosostylehub.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0035_demo",
+    "msdyn_indname": "Jessie Irwin",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "jessie.irwin@fabrikamtrends.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0036_demo",
+    "msdyn_indname": "Nathan Rigby",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "nathan.rigby@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0037_demo",
+    "msdyn_indname": "Jamal Carter",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "jamal.carter@fourthcoffeestyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0038_demo",
+    "msdyn_indname": "Sam Centrell",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "sam.centrell@lakeshoreretailcitystyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0039_demo",
+    "msdyn_indname": "Priya Desai",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "priya.desai@contosostylehub.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0040_demo",
+    "msdyn_indname": "Nia Clarke",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "nia.clarke@fabrikamtrends.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0041_demo",
+    "msdyn_indname": "Felix Henderson",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "felix.henderson@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0042_demo",
+    "msdyn_indname": "Hailey Clark",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "hailey.clark@fourthcoffeestyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0043_demo",
+    "msdyn_indname": "Markus Long",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "markus.long@lakeshoreretailcitystyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0044_demo",
+    "msdyn_indname": "Rowan Murphy",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "rowan.murphy@contosostylehub.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0045_demo",
+    "msdyn_indname": "Maya Robinson",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "maya.robinson@fabrikamtrends.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0046_demo",
+    "msdyn_indname": "Sydney Mattos",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "sydney.mattos@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0047_demo",
+    "msdyn_indname": "Elizabeth Moore",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "elizabeth.moore@fourthcoffeestyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0048_demo",
+    "msdyn_indname": "Natasha Jones",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "natasha.jones@lakeshoreretailcitystyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0049_demo",
+    "msdyn_indname": "Corey Gray",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "corey.gray@contosostylehub.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0050_demo",
+    "msdyn_indname": "Mikaela Lee",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "mikaela.lee@fabrikamtrends.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0051_demo",
+    "msdyn_indname": "Isabel Garcia",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "isabel.garcia@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0052_demo",
+    "msdyn_indname": "Ellis Turner",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "ellis.turner@fourthcoffeestyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0053_demo",
+    "msdyn_indname": "Riley Ramirez",
+    "msdyn_indtitle": "Department Lead",
+    "msdyn_indemail": "riley.ramirez@fourthcoffeestyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0054_demo",
+    "msdyn_indname": "Malik Barden",
+    "msdyn_indtitle": "Sales Lead",
+    "msdyn_indemail": "malik.barden@contosostylehub.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0055_demo",
+    "msdyn_indname": "Quinn Campbell",
+    "msdyn_indtitle": "Department Lead",
+    "msdyn_indemail": "quinn.campbell@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0056_demo",
+    "msdyn_indname": "Sara Perez",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "sara.perez@lakeshoreretailcitystyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0057_demo",
+    "msdyn_indname": "Olivia Wilson",
+    "msdyn_indtitle": "Sales Lead",
+    "msdyn_indemail": "olivia.wilson@fabrikamtrends.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0058_demo",
+    "msdyn_indname": "Quincy Brooks",
+    "msdyn_indtitle": "Customer Service Rep",
+    "msdyn_indemail": "quincy.brooks@contosostylehub.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0059_demo",
+    "msdyn_indname": "Jamie Evans",
+    "msdyn_indtitle": "Sales Lead",
+    "msdyn_indemail": "jamie.evans@fabrikamtrends.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0060_demo",
+    "msdyn_indname": "Omar Bennett",
+    "msdyn_indtitle": "Sales Lead",
+    "msdyn_indemail": "omar.bennett@lakeshoreretailcitystyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0061_demo",
+    "msdyn_indname": "Casey Morgan",
+    "msdyn_indtitle": "Sales Lead",
+    "msdyn_indemail": "casey.morgan@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0062_demo",
+    "msdyn_indname": "Victoria Burke",
+    "msdyn_indtitle": "Sales Lead",
+    "msdyn_indemail": "victoria.burke@fabrikamtrends.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0063_demo",
+    "msdyn_indname": "Julian Kim",
+    "msdyn_indtitle": "Customer Service Rep",
+    "msdyn_indemail": "julian.kim@fourthcoffeestyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0064_demo",
+    "msdyn_indname": "Devon Torres",
+    "msdyn_indtitle": "Sales Lead",
+    "msdyn_indemail": "devon.torres@fabrikamtrends.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0065_demo",
+    "msdyn_indname": "Christopher Reed",
+    "msdyn_indtitle": "Customer Service Rep",
+    "msdyn_indemail": "christopher.reed@contosostylehub.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0066_demo",
+    "msdyn_indname": "Tomas Richardson",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "tomas.richardson@fourthcoffeestyle.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0067_demo",
+    "msdyn_indname": "Shawn Hughes",
+    "msdyn_indtitle": "Customer Service Rep",
+    "msdyn_indemail": "shawn.hughes@contosostylehub.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0068_demo",
+    "msdyn_indname": "Anthony Ivanov",
+    "msdyn_indtitle": "Sales Lead",
+    "msdyn_indemail": "anthony.ivanov@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0069_demo",
+    "msdyn_indname": "Malik Johnson",
+    "msdyn_indtitle": "Shift Supervisor",
+    "msdyn_indemail": "malik.johnson@bellowscollegefashion.com"
+  },
+  {
+    "msdyn_indworkerid": "WorkerId_0070_demo",
+    "msdyn_indname": "Alex Johnson",
+    "msdyn_indtitle": "Sales Associate",
+    "msdyn_indemail": "alex.johnson@fabrikamtrends.com"
+  }
+]
