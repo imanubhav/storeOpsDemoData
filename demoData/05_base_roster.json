@@ -1,6 +1,6 @@
 [
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -9,7 +9,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -18,7 +18,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -27,7 +27,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -36,7 +36,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -45,7 +45,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -54,7 +54,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -63,7 +63,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 11,
     "msdyn_indtotalnumberofemployees": 15,
@@ -72,7 +72,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 11,
     "msdyn_indtotalnumberofemployees": 15,
@@ -81,7 +81,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 11,
     "msdyn_indtotalnumberofemployees": 15,
@@ -90,7 +90,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 12,
     "msdyn_indtotalnumberofemployees": 15,
@@ -99,7 +99,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 12,
     "msdyn_indtotalnumberofemployees": 15,
@@ -108,7 +108,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 12,
     "msdyn_indtotalnumberofemployees": 15,
@@ -117,7 +117,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -126,7 +126,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -135,7 +135,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -144,7 +144,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -153,7 +153,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -162,7 +162,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -171,7 +171,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -180,7 +180,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -189,7 +189,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -198,7 +198,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -207,7 +207,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -216,7 +216,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -225,7 +225,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -234,7 +234,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -243,7 +243,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -252,7 +252,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -261,7 +261,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -270,7 +270,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -279,7 +279,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -288,7 +288,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -297,7 +297,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -306,7 +306,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -315,7 +315,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -324,7 +324,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -333,7 +333,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -342,7 +342,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -351,7 +351,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -360,7 +360,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -369,7 +369,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -378,7 +378,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -387,7 +387,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -396,7 +396,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -405,7 +405,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -414,7 +414,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -423,7 +423,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -432,7 +432,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -441,7 +441,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -450,7 +450,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -459,7 +459,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -468,7 +468,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -477,7 +477,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -486,7 +486,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -495,7 +495,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -504,7 +504,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -513,7 +513,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -522,7 +522,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -531,7 +531,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -540,7 +540,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -549,7 +549,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -558,7 +558,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -567,7 +567,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -576,7 +576,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -585,7 +585,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -594,7 +594,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -603,7 +603,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -612,7 +612,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -621,7 +621,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -630,7 +630,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -639,7 +639,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -648,7 +648,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -657,7 +657,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -666,7 +666,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -675,7 +675,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -684,7 +684,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -693,7 +693,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -702,7 +702,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -711,7 +711,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -720,7 +720,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -729,7 +729,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -738,7 +738,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -747,7 +747,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -756,7 +756,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -765,7 +765,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -774,7 +774,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -783,7 +783,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -792,7 +792,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 11,
     "msdyn_indtotalnumberofemployees": 15,
@@ -801,7 +801,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 11,
     "msdyn_indtotalnumberofemployees": 15,
@@ -810,7 +810,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_000_demo",
+    "msdyn_indstoreidentifier": "StoreId_000_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 11,
     "msdyn_indtotalnumberofemployees": 15,
@@ -819,7 +819,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -828,7 +828,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -837,7 +837,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -846,7 +846,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -855,7 +855,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -864,7 +864,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -873,7 +873,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -882,7 +882,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -891,7 +891,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -900,7 +900,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -909,7 +909,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 14,
@@ -918,7 +918,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 14,
@@ -927,7 +927,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 14,
@@ -936,7 +936,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -945,7 +945,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -954,7 +954,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -963,7 +963,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -972,7 +972,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -981,7 +981,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -990,7 +990,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -999,7 +999,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1008,7 +1008,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1017,7 +1017,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1026,7 +1026,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1035,7 +1035,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1044,7 +1044,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1053,7 +1053,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1062,7 +1062,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1071,7 +1071,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1080,7 +1080,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1089,7 +1089,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1098,7 +1098,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1107,7 +1107,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1116,7 +1116,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1125,7 +1125,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1134,7 +1134,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1143,7 +1143,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1152,7 +1152,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1161,7 +1161,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1170,7 +1170,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1179,7 +1179,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1188,7 +1188,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1197,7 +1197,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1206,7 +1206,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1215,7 +1215,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1224,7 +1224,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1233,7 +1233,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1242,7 +1242,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1251,7 +1251,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1260,7 +1260,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1269,7 +1269,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1278,7 +1278,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1287,7 +1287,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1296,7 +1296,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1305,7 +1305,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1314,7 +1314,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1323,7 +1323,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1332,7 +1332,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1341,7 +1341,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1350,7 +1350,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1359,7 +1359,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1368,7 +1368,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1377,7 +1377,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1386,7 +1386,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1395,7 +1395,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1404,7 +1404,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1413,7 +1413,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1422,7 +1422,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1431,7 +1431,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1440,7 +1440,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1449,7 +1449,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1458,7 +1458,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1467,7 +1467,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1476,7 +1476,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1485,7 +1485,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1494,7 +1494,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1503,7 +1503,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1512,7 +1512,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1521,7 +1521,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1530,7 +1530,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1539,7 +1539,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1548,7 +1548,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1557,7 +1557,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1566,7 +1566,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1575,7 +1575,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1584,7 +1584,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1593,7 +1593,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1602,7 +1602,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1611,7 +1611,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1620,7 +1620,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1629,7 +1629,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_001_demo",
+    "msdyn_indstoreidentifier": "StoreId_001_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 14,
@@ -1638,7 +1638,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1647,7 +1647,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1656,7 +1656,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1665,7 +1665,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1674,7 +1674,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1683,7 +1683,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1692,7 +1692,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1701,7 +1701,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1710,7 +1710,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1719,7 +1719,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1728,7 +1728,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1737,7 +1737,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1746,7 +1746,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1755,7 +1755,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1764,7 +1764,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1773,7 +1773,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1782,7 +1782,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1791,7 +1791,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1800,7 +1800,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1809,7 +1809,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1818,7 +1818,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1827,7 +1827,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1836,7 +1836,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1845,7 +1845,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1854,7 +1854,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1863,7 +1863,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1872,7 +1872,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1881,7 +1881,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1890,7 +1890,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1899,7 +1899,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1908,7 +1908,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1917,7 +1917,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1926,7 +1926,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1935,7 +1935,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1944,7 +1944,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1953,7 +1953,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1962,7 +1962,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1971,7 +1971,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1980,7 +1980,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1989,7 +1989,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 4,
     "msdyn_indtotalnumberofemployees": 12,
@@ -1998,7 +1998,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 4,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2007,7 +2007,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 4,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2016,7 +2016,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 4,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2025,7 +2025,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 4,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2034,7 +2034,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 4,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2043,7 +2043,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 4,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2052,7 +2052,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2061,7 +2061,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2070,7 +2070,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2079,7 +2079,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2088,7 +2088,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2097,7 +2097,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2106,7 +2106,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2115,7 +2115,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2124,7 +2124,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2133,7 +2133,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2142,7 +2142,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2151,7 +2151,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2160,7 +2160,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2169,7 +2169,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2178,7 +2178,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2187,7 +2187,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2196,7 +2196,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2205,7 +2205,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2214,7 +2214,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2223,7 +2223,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 4,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2232,7 +2232,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 4,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2241,7 +2241,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 4,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2250,7 +2250,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 4,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2259,7 +2259,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 4,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2268,7 +2268,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 4,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2277,7 +2277,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 4,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2286,7 +2286,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2295,7 +2295,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2304,7 +2304,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 5,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2313,7 +2313,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2322,7 +2322,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2331,7 +2331,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2340,7 +2340,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2349,7 +2349,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2358,7 +2358,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2367,7 +2367,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2376,7 +2376,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2385,7 +2385,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2394,7 +2394,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2403,7 +2403,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2412,7 +2412,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2421,7 +2421,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2430,7 +2430,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2439,7 +2439,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2448,7 +2448,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_002_demo",
+    "msdyn_indstoreidentifier": "StoreId_002_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 12,
@@ -2457,7 +2457,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2466,7 +2466,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2475,7 +2475,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2484,7 +2484,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2493,7 +2493,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2502,7 +2502,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2511,7 +2511,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2520,7 +2520,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2529,7 +2529,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2538,7 +2538,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2547,7 +2547,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2556,7 +2556,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2565,7 +2565,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2574,7 +2574,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2583,7 +2583,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2592,7 +2592,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2601,7 +2601,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2610,7 +2610,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2619,7 +2619,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2628,7 +2628,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2637,7 +2637,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2646,7 +2646,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2655,7 +2655,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2664,7 +2664,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2673,7 +2673,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2682,7 +2682,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2691,7 +2691,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2700,7 +2700,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2709,7 +2709,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2718,7 +2718,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2727,7 +2727,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2736,7 +2736,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2745,7 +2745,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2754,7 +2754,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2763,7 +2763,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2772,7 +2772,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2781,7 +2781,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2790,7 +2790,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2799,7 +2799,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2808,7 +2808,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2817,7 +2817,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2826,7 +2826,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2835,7 +2835,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2844,7 +2844,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2853,7 +2853,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2862,7 +2862,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 6,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2871,7 +2871,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2880,7 +2880,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2889,7 +2889,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2898,7 +2898,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2907,7 +2907,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2916,7 +2916,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2925,7 +2925,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2934,7 +2934,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2943,7 +2943,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2952,7 +2952,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2961,7 +2961,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2970,7 +2970,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2979,7 +2979,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2988,7 +2988,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -2997,7 +2997,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3006,7 +3006,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3015,7 +3015,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3024,7 +3024,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3033,7 +3033,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3042,7 +3042,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3051,7 +3051,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3060,7 +3060,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3069,7 +3069,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3078,7 +3078,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3087,7 +3087,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3096,7 +3096,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3105,7 +3105,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3114,7 +3114,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3123,7 +3123,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3132,7 +3132,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3141,7 +3141,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3150,7 +3150,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3159,7 +3159,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3168,7 +3168,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3177,7 +3177,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3186,7 +3186,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3195,7 +3195,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3204,7 +3204,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3213,7 +3213,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3222,7 +3222,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3231,7 +3231,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3240,7 +3240,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3249,7 +3249,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3258,7 +3258,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3267,7 +3267,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_003_demo",
+    "msdyn_indstoreidentifier": "StoreId_003_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 14,
@@ -3276,7 +3276,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3285,7 +3285,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3294,7 +3294,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3303,7 +3303,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3312,7 +3312,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3321,7 +3321,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3330,7 +3330,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3339,7 +3339,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3348,7 +3348,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3357,7 +3357,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3366,7 +3366,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 11,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3375,7 +3375,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 11,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3384,7 +3384,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Sunday",
     "msdyn_indnumberofemployees": 11,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3393,7 +3393,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3402,7 +3402,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3411,7 +3411,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3420,7 +3420,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3429,7 +3429,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3438,7 +3438,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3447,7 +3447,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3456,7 +3456,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3465,7 +3465,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3474,7 +3474,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3483,7 +3483,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3492,7 +3492,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3501,7 +3501,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Monday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3510,7 +3510,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3519,7 +3519,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3528,7 +3528,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3537,7 +3537,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3546,7 +3546,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3555,7 +3555,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3564,7 +3564,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3573,7 +3573,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3582,7 +3582,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3591,7 +3591,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3600,7 +3600,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3609,7 +3609,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3618,7 +3618,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Tuesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3627,7 +3627,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3636,7 +3636,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3645,7 +3645,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3654,7 +3654,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3663,7 +3663,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3672,7 +3672,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3681,7 +3681,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3690,7 +3690,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3699,7 +3699,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3708,7 +3708,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3717,7 +3717,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3726,7 +3726,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3735,7 +3735,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Wednesday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3744,7 +3744,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3753,7 +3753,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3762,7 +3762,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3771,7 +3771,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3780,7 +3780,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3789,7 +3789,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3798,7 +3798,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3807,7 +3807,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3816,7 +3816,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3825,7 +3825,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3834,7 +3834,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3843,7 +3843,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3852,7 +3852,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Thursday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3861,7 +3861,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3870,7 +3870,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3879,7 +3879,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3888,7 +3888,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3897,7 +3897,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3906,7 +3906,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3915,7 +3915,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 7,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3924,7 +3924,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3933,7 +3933,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3942,7 +3942,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 8,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3951,7 +3951,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3960,7 +3960,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3969,7 +3969,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Friday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3978,7 +3978,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3987,7 +3987,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -3996,7 +3996,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -4005,7 +4005,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -4014,7 +4014,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -4023,7 +4023,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -4032,7 +4032,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 9,
     "msdyn_indtotalnumberofemployees": 15,
@@ -4041,7 +4041,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -4050,7 +4050,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -4059,7 +4059,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 10,
     "msdyn_indtotalnumberofemployees": 15,
@@ -4068,7 +4068,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 11,
     "msdyn_indtotalnumberofemployees": 15,
@@ -4077,7 +4077,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 11,
     "msdyn_indtotalnumberofemployees": 15,
@@ -4086,7 +4086,7 @@
     "msdyn_indvalidto": "2026-12-15"
   },
   {
-    "msdyn_indstoreid": "StoreId_004_demo",
+    "msdyn_indstoreidentifier": "StoreId_004_demo",
     "msdyn_inddayofweek": "Saturday",
     "msdyn_indnumberofemployees": 11,
     "msdyn_indtotalnumberofemployees": 15,
